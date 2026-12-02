@@ -21,6 +21,13 @@ public class Main {
                     Day1.part2();
                 }
             }
+            case 2 -> {
+                if (part == 1) {
+                    Day2.part1();
+                } else {
+                    Day2.part2();
+                }
+            }
         }
     }
 }
